@@ -1,0 +1,35 @@
+script ejecutado: 02-blast.sbatch
+enviado a la cola con: ejecucion=$(sbatch --parsable 02-blast.sbatch)
+identificador: ID 7
+salida estado:
+JobId=7 JobName=blast
+   UserId=alumno(1001) GroupId=alumno(1001) MCS_label=N/A
+   Priority=1 Nice=0 Account=(null) QOS=(null)
+   JobState=COMPLETED Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:00:06 TimeLimit=00:02:00 TimeMin=N/A
+   SubmitTime=2026-12-14T11:08:46 EligibleTime=2026-12-14T11:08:46
+   AccrueTime=2026-12-14T11:08:46
+   StartTime=2026-12-14T11:08:46 EndTime=2026-12-14T11:08:52 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-14T11:08:46 Scheduler=Backfill
+   Partition=docencia AllocNode:Sid=localhost:543
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=aula01
+   BatchHost=aula01
+   NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=1,mem=1M,node=1,billing=1
+   AllocTRES=cpu=2,node=1,billing=2
+   Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=*
+   MinCPUsNode=1 MinMemoryNode=0 MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=NO Exclusive=NODE Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/workspaces/aula-hpc-diploma-bioinfo-upo/02-blast.sbatch
+   SubmitLine=sbatch --parsable 02-blast.sbatch
+   WorkDir=/workspaces/aula-hpc-diploma-bioinfo-upo
+   StdErr=
+   StdIn=/dev/null
+   StdOut=/workspaces/aula-hpc-diploma-bioinfo-upo/blast-7.out
+   TresPerTask=cpu=1
+contenido salida: 
+consulta_docente        referencia_objetivo     100.000 180     1.24e-93        325
+consulta_docente        referencia_objetivo     100.000 12      0.020   22.9
